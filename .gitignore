@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode per-user state (breakpoints, scheme order, UI layout)
+xcuserdata/
+*.xcuserstate
+
+# Xcode build output
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local tooling
+.claude/
